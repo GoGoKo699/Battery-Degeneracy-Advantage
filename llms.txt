@@ -1,0 +1,16 @@
+# Energy degeneracy doubles the battery restoration exponent
+
+> For a heralded exact qubit flip at fixed success p, allowing degenerate battery levels doubles the optimal exponential rate of conditional trace-distance restoration from −log(p)/4 to −log(p)/2 per unit span.
+
+Compare ladders from 0 through L in units of the qubit gap. Both allow arbitrary mixed input batteries. The gate must be exact on every successful trial, including for entangled inputs. Failure can consume the battery. The score compares the returned battery itself with its input state, with no test of a purification.
+
+## Reading routes
+- [Question and scope](https://github.com/GoGoKo699/Battery-Degeneracy-Advantage/blob/main/README.md)
+- [Definitions, assumptions and statement](https://github.com/GoGoKo699/Battery-Degeneracy-Advantage/blob/main/science/README.md)
+- [Where the second factor of two enters](https://github.com/GoGoKo699/Battery-Degeneracy-Advantage/blob/main/science/degeneracy.md)
+- [Worked example](https://github.com/GoGoKo699/Battery-Degeneracy-Advantage/blob/main/learning/tutorial.md)
+- [Thirty milestones and textbook sections](https://github.com/GoGoKo699/Battery-Degeneracy-Advantage/blob/main/learning/README.md)
+- [Comparisons and attribution](https://github.com/GoGoKo699/Battery-Degeneracy-Advantage/blob/main/references/README.md)
+- [Tests, expected output and limitations](https://github.com/GoGoKo699/Battery-Degeneracy-Advantage/blob/main/verification/README.md)
+
+Use the proof for quantitative claims. Keep the model restrictions with the conclusion.
